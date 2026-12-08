@@ -1,6 +1,7 @@
 # 🗄️ Data_Digger – SQL Database Management & Analysis
 
 <p align="center">
+
 # 👩‍💻 Author
 
 **Drashti Vasukul**
