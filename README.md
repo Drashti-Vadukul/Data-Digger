@@ -83,32 +83,17 @@ The main objectives of Data_Digger are:
 
 The database contains four main tables:
 
-<box border radius="lg" gap={3} padding={3}>
-  <box gap={1}>
-    **1. Customer**
+### 1. Customer
+Stores customer information such as customer ID, name, email, and address.
 
-    <text color="secondary" size="sm">Stores customer information such as customer ID, name, email, and address.</text>
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **2. Orders**
+### 2. Orders
+Stores order information, customer references, order dates, and total amounts.
 
-    <text color="secondary" size="sm">Stores order information, customer references, order dates, and total amounts.</text>
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **3. Products**
+### 3. Products
+Stores product names, prices, product IDs, and available stock.
 
-    <text color="secondary" size="sm">Stores product names, prices, product IDs, and available stock.</text>
-  </box>
-  <divider color="subtle"/>
-  <box gap={1}>
-    **4. OrderDetails**
-
-    <text color="secondary" size="sm">Stores individual order items, product references, quantities, and subtotals.</text>
-  </box>
-</box>
-
+### 4. OrderDetails
+Stores individual order items, product references, quantities, and subtotals.
 ---
 
 ## 📊 Database Schema
@@ -670,23 +655,16 @@ My future learning goals include:
 # 📂 Project Structure
 
 ```text
-Data_Digger/
+|── Data_Digger.sql
 │
-├── README.md
+├── Data_Digger.txt
 │
-└── Data_Digger.sql
+└── README.md
 ```
 
 *The SQL file contains the database creation statements, table definitions, sample records, and practical queries.*
 
 ---
-
-# 👩‍💻 Author
-
-**Drashti Vasukul**
-
-A BCA student interested in SQL, Python, AI, Machine Learning, and Data Science. Currently building practical database management and data analysis skills through hands-on learning and projects.
-
 ---
 
 <p align="center">
